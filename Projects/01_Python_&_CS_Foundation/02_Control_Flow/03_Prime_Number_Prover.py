@@ -1,17 +1,18 @@
 # 03. Prime Number Prover 
 
 while True:
-  number = int(input("Enter a number: ")
-    for i in range(1,101):
-      prove = number % i
-      if number == 0 or number == 1:
+  number = int(input("Enter a number: "))
+  if number == 0 or number == 1:
         print("0 and 1 do not count")
-        exit = str(input("Do you want to exit ( Yes or No ): "))
-      elif prove == 0:
-        print(f"{j} is a composite number")
-        exit = str(input("Do you want to exit ( Yes or No): ")
-      elif prove not == 0:
-        print(f"{j} is a prime number")
-        exit = str(input("Do you want to exit ( Yes or No): "))
-      if exit == "Yes":
-        break
+  else: 
+      for i in range(2,number):
+            prove = number % i
+            if prove == 0:
+             print(f"{number} is a composite number")
+             break
+      else:
+       print(f"{number} is a prime number")
+  if exit == "Yes":
+   break
+  else:
+   continue

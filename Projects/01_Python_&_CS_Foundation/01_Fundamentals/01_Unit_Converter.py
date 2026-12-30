@@ -9,5 +9,5 @@ fahrenheit = round((celcius * 9 / 5),2)
 print(f"{celcius} C° are {fahrenheit} °F")
 print()
 kg = float(input("Enter a number of kg: "))
-pound = kg * 2.205
+pound = round(kg * 2.205,2)
 print(f"{kg} kg are {pound} lbs")
