@@ -4,7 +4,7 @@
 
 # Types:
 
-# 01. str - short for string, values in your on-screen-keyboard.
+# 01. str - short for string, values in your on-screen-keyboard, need to be enclosed in string quotes "" or ''.
 
 # 02. int - short for integer, are whole numbers.
 
